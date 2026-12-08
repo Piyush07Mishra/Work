@@ -1,0 +1,8 @@
+#ifndef FILE_TRANSFER_H
+#define FILE_TRANSFER_H
+#define TCP_PORT 9020
+#define CHUNK_SIZE 1024
+#define MAX_FILENAME 255
+#define MAX_FILE_SIZE (1024ULL * 1024ULL * 1024ULL)
+#define MAGIC "TCPF"
+#endif

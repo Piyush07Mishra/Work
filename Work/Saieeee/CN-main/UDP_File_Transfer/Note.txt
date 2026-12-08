@@ -1,0 +1,6 @@
+UDP FILE TRANSFER PROJECT
+
+This is a sample text file.
+We are testing file transfer using UDP sockets in C.
+
+The file is transferred from sender to receiver.
